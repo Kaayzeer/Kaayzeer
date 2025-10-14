@@ -33,10 +33,3 @@ In my free time, I collaborate with friends in projects and Im always broadening
 
 ### Whant me to create you a project?
 - 💬 What can i do for you?
-
-
-#### You can reach me at:
-
-📫 nmrb60@gmail.com
-
-# NIKOLAS ROSINELLI 
