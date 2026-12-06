@@ -1,5 +1,5 @@
 # Hi there, I'm Nikolas Rosinelli
-### Fullstack Developer @ Kaptena, Stockholm
+### Fullstack Developer
  
 I build and scale business-critical systems in cloud environments. Right now I work across the full stack in a monorepo architecture with shared domain models between backend and frontend, using Node.js, NestJS, Vue 3 and TypeScript, deployed on AWS.
  
